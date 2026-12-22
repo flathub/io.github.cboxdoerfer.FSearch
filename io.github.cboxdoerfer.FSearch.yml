@@ -22,5 +22,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/cboxdoerfer/fsearch.git
-        tag: 0.3.2
-        commit: 6d119c034410516cfb2104108fc96d1c29a7b222
+        tag: 0.3.3
+        commit: 426fd883b616ae1661c31bb0fd435d2e01756e43
